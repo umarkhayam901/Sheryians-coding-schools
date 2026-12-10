@@ -1,0 +1,7 @@
+input{
+    margin: 100px;
+    border: 5px;
+    border-radius: 2px;
+    border-color: rgb(14, 16, 15);
+    border-style:double;
+}
